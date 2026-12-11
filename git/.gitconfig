@@ -21,6 +21,7 @@
 	l50 = log --oneline --decorate=full -50
 	l60 = log --oneline --decorate=full -60
 	la = log --all --branches --decorate=full --graph --oneline
+	la2 = log --graph --pretty=format:\"%Cred%h%Creset %s %C(auto)%d %Cgreen(%cr) %C(bold blue)<%an>%Creset\" --abbrev-commit --all --branches --decorate=full
 	lg = log --decorate=full --graph
 	ln = log --decorate=full
 	logline = log --graph --pretty=format:'%Cred%h%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit

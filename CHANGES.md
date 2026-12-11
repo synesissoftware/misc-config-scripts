@@ -23,6 +23,11 @@
 - [0.0.0](#000)
 
 
+## 0.9.0 - 11th December 2026
+
+* **git/.gitconfig** now defines `la2` alias, which provides richer form of `la`;
+
+
 ## 0.8.2 - 18th September 2026
 
 * **README.md** product surface is now **`.commonrc`** and **`.gitconfig`** only;
@@ -167,6 +172,5 @@
 ## 0.0.0 - 23th April 2021
 
 * initial commit;
-
 
 <!-- ########################### end of file ########################### -->
