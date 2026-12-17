@@ -23,6 +23,11 @@
 - [0.0.0](#000)
 
 
+## 0.8.3 - 18th December 2026
+
+* "… end of file …";
+
+
 ## 0.8.2 - 18th September 2026
 
 * **README.md** product surface is now **`.commonrc`** and **`.gitconfig`** only;
@@ -167,6 +172,5 @@
 ## 0.0.0 - 23th April 2021
 
 * initial commit;
-
 
 <!-- ########################### end of file ########################### -->

@@ -4,7 +4,7 @@
 # Purpose:  A base .bashrc / .zshrc
 #
 # Created:  Many, many years ago
-# Updated:  23rd August 2026
+# Updated:  17th December 2026
 #
 # Author:   Matt Wilson
 #
@@ -485,7 +485,6 @@ else
 
 	[ -t 1 ] && >&2 echo "ALERT: shell not recognised as either 'bash' or 'zsh'"
 fi
-
 
 # ############################## end of file ############################## #
 

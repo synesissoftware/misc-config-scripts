@@ -30,5 +30,4 @@
 * [x] ~~~Add GitHub Actions workflow (**ci.yml**) to validate **unix/.commonrc** syntax~~~ ✅;
 * [ ] Extend **ci.yml** to run ShellCheck and validate syntax for Zsh as well as Bash;
 
-
 <!-- ########################### end of file ########################### -->

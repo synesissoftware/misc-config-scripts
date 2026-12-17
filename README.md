@@ -98,5 +98,4 @@ A peer project providing development helpers and project drop-in templates is [*
 * **TODO** — see [**TODO.md**](./TODO.md);
 * **License** — BSD-3-Clause; see [**LICENSE**](./LICENSE).
 
-
 <!-- ########################### end of file ########################### -->
